@@ -178,45 +178,6 @@ struct TableHeading: View {
     }
 }
 
-struct MealRow: View {
-    let meal: MealSummary
-
-    var body: some View {
-        HStack(spacing: HearthTokens.separation) {
-            AsyncImage(url: meal.thumbnailURL) { phase in
-                switch phase {
-                case .success(let image):
-                    image
-                        .resizable()
-                        .scaledToFill()
-                default:
-                    HearthTokens.backgroundLift
-                }
-            }
-            .frame(width: HearthTokens.thumb, height: HearthTokens.thumb)
-            .clipShape(RoundedRectangle(cornerRadius: HearthTokens.cornerSmall, style: .continuous))
-
-            VStack(alignment: .leading, spacing: HearthTokens.spaceXS) {
-                Text(meal.name)
-                    .font(HearthTokens.bodyStrong)
-                    .foregroundStyle(HearthTokens.textPrimary)
-                    .lineLimit(2)
-                Text(meal.id)
-                    .font(HearthTokens.caption)
-                    .foregroundStyle(HearthTokens.textSecondary)
-            }
-            Spacer(minLength: 0)
-        }
-        .padding(HearthTokens.spaceSM)
-        .background(HearthTokens.surface)
-        .clipShape(RoundedRectangle(cornerRadius: HearthTokens.corner, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: HearthTokens.corner, style: .continuous)
-                .stroke(HearthTokens.stroke, lineWidth: 1)
-        )
-    }
-}
-
 struct MemberAvatar: View {
     let name: String
 
@@ -235,30 +196,6 @@ struct MemberAvatar: View {
     }
 }
 
-struct ProfileFact: View {
-    let labelKey: LocalizedStringKey
-    let value: String
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: HearthTokens.spaceXS) {
-            Text(labelKey)
-                .font(HearthTokens.caption)
-                .foregroundStyle(HearthTokens.textSecondary)
-            Text(value)
-                .font(HearthTokens.body)
-                .foregroundStyle(HearthTokens.textPrimary)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(HearthTokens.spaceMD)
-        .background(HearthTokens.surface)
-        .clipShape(RoundedRectangle(cornerRadius: HearthTokens.corner, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: HearthTokens.corner, style: .continuous)
-                .stroke(HearthTokens.stroke, lineWidth: 1)
-        )
-    }
-}
-
 struct SettingsRow: View {
     let titleKey: LocalizedStringKey
     let systemImage: String
@@ -273,9 +210,6 @@ struct SettingsRow: View {
                 .font(HearthTokens.body)
                 .foregroundStyle(HearthTokens.textPrimary)
             Spacer(minLength: HearthTokens.spaceSM)
-            Image(systemName: "chevron.right")
-                .font(HearthTokens.caption)
-                .foregroundStyle(HearthTokens.textSecondary)
         }
         .padding(HearthTokens.spaceMD)
         .background(HearthTokens.surface)

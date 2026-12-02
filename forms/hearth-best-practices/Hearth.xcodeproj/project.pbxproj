@@ -15,20 +15,10 @@
 		B0000006 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000006 /* SplashView.swift */; };
 		B0000007 /* TablesHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000007 /* TablesHomeView.swift */; };
 		B0000008 /* TableDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000008 /* TableDetailView.swift */; };
-		B0000009 /* WaitlistSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000009 /* WaitlistSheet.swift */; };
-		B0000010 /* FeedbackSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000010 /* FeedbackSheet.swift */; };
 		B0000011 /* MenuBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000011 /* MenuBrowserView.swift */; };
 		B0000012 /* YouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000012 /* YouView.swift */; };
-		B0000013 /* ClubDeskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000013 /* ClubDeskView.swift */; };
-		B0000014 /* ProblemReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000014 /* ProblemReportView.swift */; };
-		B0000015 /* ProfileEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000015 /* ProfileEditView.swift */; };
-		B0000016 /* VisitSurveySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000016 /* VisitSurveySheet.swift */; };
 		B0000017 /* SupperTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000017 /* SupperTable.swift */; };
-		B0000018 /* MenuModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000018 /* MenuModels.swift */; };
 		B0000019 /* Member.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000019 /* Member.swift */; };
-		B0000020 /* NetworkConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000020 /* NetworkConfiguration.swift */; };
-		B0000021 /* SharedJSONCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000021 /* SharedJSONCodec.swift */; };
-		B0000022 /* MealCatalogClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000022 /* MealCatalogClient.swift */; };
 		B0000023 /* ClubStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000023 /* ClubStore.swift */; };
 		B0000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0000024 /* Assets.xcassets */; };
 		B0000025 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0000025 /* Localizable.xcstrings */; };
@@ -44,20 +34,10 @@
 		F0000006 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		F0000007 /* TablesHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TablesHomeView.swift; sourceTree = "<group>"; };
 		F0000008 /* TableDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableDetailView.swift; sourceTree = "<group>"; };
-		F0000009 /* WaitlistSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaitlistSheet.swift; sourceTree = "<group>"; };
-		F0000010 /* FeedbackSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackSheet.swift; sourceTree = "<group>"; };
 		F0000011 /* MenuBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBrowserView.swift; sourceTree = "<group>"; };
 		F0000012 /* YouView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouView.swift; sourceTree = "<group>"; };
-		F0000013 /* ClubDeskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClubDeskView.swift; sourceTree = "<group>"; };
-		F0000014 /* ProblemReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemReportView.swift; sourceTree = "<group>"; };
-		F0000015 /* ProfileEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditView.swift; sourceTree = "<group>"; };
-		F0000016 /* VisitSurveySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitSurveySheet.swift; sourceTree = "<group>"; };
 		F0000017 /* SupperTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupperTable.swift; sourceTree = "<group>"; };
-		F0000018 /* MenuModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuModels.swift; sourceTree = "<group>"; };
 		F0000019 /* Member.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Member.swift; sourceTree = "<group>"; };
-		F0000020 /* NetworkConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkConfiguration.swift; sourceTree = "<group>"; };
-		F0000021 /* SharedJSONCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedJSONCodec.swift; sourceTree = "<group>"; };
-		F0000022 /* MealCatalogClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealCatalogClient.swift; sourceTree = "<group>"; };
 		F0000023 /* ClubStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClubStore.swift; sourceTree = "<group>"; };
 		F0000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F0000025 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -155,10 +135,8 @@
 		G0000009 /* Tables */ = {
 			isa = PBXGroup;
 			children = (
-				F0000010 /* FeedbackSheet.swift */,
 				F0000008 /* TableDetailView.swift */,
 				F0000007 /* TablesHomeView.swift */,
-				F0000009 /* WaitlistSheet.swift */,
 			);
 			path = Tables;
 			sourceTree = "<group>";
@@ -174,10 +152,6 @@
 		G0000011 /* You */ = {
 			isa = PBXGroup;
 			children = (
-				F0000013 /* ClubDeskView.swift */,
-				F0000014 /* ProblemReportView.swift */,
-				F0000015 /* ProfileEditView.swift */,
-				F0000016 /* VisitSurveySheet.swift */,
 				F0000012 /* YouView.swift */,
 			);
 			path = You;
@@ -187,7 +161,6 @@
 			isa = PBXGroup;
 			children = (
 				F0000019 /* Member.swift */,
-				F0000018 /* MenuModels.swift */,
 				F0000017 /* SupperTable.swift */,
 			);
 			path = Models;
@@ -197,9 +170,6 @@
 			isa = PBXGroup;
 			children = (
 				F0000023 /* ClubStore.swift */,
-				F0000022 /* MealCatalogClient.swift */,
-				F0000020 /* NetworkConfiguration.swift */,
-				F0000021 /* SharedJSONCodec.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -277,20 +247,10 @@
 				B0000006 /* SplashView.swift in Sources */,
 				B0000007 /* TablesHomeView.swift in Sources */,
 				B0000008 /* TableDetailView.swift in Sources */,
-				B0000009 /* WaitlistSheet.swift in Sources */,
-				B0000010 /* FeedbackSheet.swift in Sources */,
 				B0000011 /* MenuBrowserView.swift in Sources */,
 				B0000012 /* YouView.swift in Sources */,
-				B0000013 /* ClubDeskView.swift in Sources */,
-				B0000014 /* ProblemReportView.swift in Sources */,
-				B0000015 /* ProfileEditView.swift in Sources */,
-				B0000016 /* VisitSurveySheet.swift in Sources */,
 				B0000017 /* SupperTable.swift in Sources */,
-				B0000018 /* MenuModels.swift in Sources */,
 				B0000019 /* Member.swift in Sources */,
-				B0000020 /* NetworkConfiguration.swift in Sources */,
-				B0000021 /* SharedJSONCodec.swift in Sources */,
-				B0000022 /* MealCatalogClient.swift in Sources */,
 				B0000023 /* ClubStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

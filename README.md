@@ -26,6 +26,6 @@ Same catalog product surface as `cosmos-catalog-all-mixed`, with a different hos
 
 ## hearth-best-practices
 
-Hearth is a supper club. Members see this week's tables, browse a public menu, and open edit profile, the club desk, a problem report, a full table's waitlist, feedback on a past seating, and a short survey.
+Hearth is a supper club. Members see this week's tables and a menu button. Edit profile, contact the club, report a problem, the short survey, the waitlist, feedback, and the public menu are buttons with no destination.
 
-The menu reads TheMealDB (`https://www.themealdb.com/api/json/v1/1/`): categories, areas, and ingredients, then dishes for one category, one area, or several ingredients.
+The menu button is the place for a later form. There is no meal API client in the app.
