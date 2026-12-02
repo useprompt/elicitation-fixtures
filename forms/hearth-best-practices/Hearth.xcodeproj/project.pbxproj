@@ -11,7 +11,16 @@
 		B0000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000002 /* RootView.swift */; };
 		B0000003 /* HearthTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000003 /* HearthTokens.swift */; };
 		B0000004 /* FormPrimitives.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000004 /* FormPrimitives.swift */; };
-		B0000005 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000005 /* SharedComponents.swift */; };
+		B0000027 /* ScreenBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000027 /* ScreenBackground.swift */; };
+		B0000028 /* HearthNavigationChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000028 /* HearthNavigationChrome.swift */; };
+		B0000029 /* SectionLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000029 /* SectionLabel.swift */; };
+		B0000030 /* EmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000030 /* EmptyState.swift */; };
+		B0000031 /* ChoiceChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000031 /* ChoiceChip.swift */; };
+		B0000032 /* SeatPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000032 /* SeatPill.swift */; };
+		B0000033 /* TableCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000033 /* TableCard.swift */; };
+		B0000034 /* TableHeading.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000034 /* TableHeading.swift */; };
+		B0000035 /* MemberAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000035 /* MemberAvatar.swift */; };
+		B0000036 /* SettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000036 /* SettingsRow.swift */; };
 		B0000006 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000006 /* SplashView.swift */; };
 		B0000007 /* TablesHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000007 /* TablesHomeView.swift */; };
 		B0000008 /* TableDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000008 /* TableDetailView.swift */; };
@@ -30,7 +39,16 @@
 		F0000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		F0000003 /* HearthTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthTokens.swift; sourceTree = "<group>"; };
 		F0000004 /* FormPrimitives.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormPrimitives.swift; sourceTree = "<group>"; };
-		F0000005 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		F0000027 /* ScreenBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBackground.swift; sourceTree = "<group>"; };
+		F0000028 /* HearthNavigationChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthNavigationChrome.swift; sourceTree = "<group>"; };
+		F0000029 /* SectionLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionLabel.swift; sourceTree = "<group>"; };
+		F0000030 /* EmptyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyState.swift; sourceTree = "<group>"; };
+		F0000031 /* ChoiceChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChoiceChip.swift; sourceTree = "<group>"; };
+		F0000032 /* SeatPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeatPill.swift; sourceTree = "<group>"; };
+		F0000033 /* TableCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableCard.swift; sourceTree = "<group>"; };
+		F0000034 /* TableHeading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableHeading.swift; sourceTree = "<group>"; };
+		F0000035 /* MemberAvatar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemberAvatar.swift; sourceTree = "<group>"; };
+		F0000036 /* SettingsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRow.swift; sourceTree = "<group>"; };
 		F0000006 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		F0000007 /* TablesHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TablesHomeView.swift; sourceTree = "<group>"; };
 		F0000008 /* TableDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableDetailView.swift; sourceTree = "<group>"; };
@@ -98,19 +116,20 @@
 		G0000005 /* DesignSystem */ = {
 			isa = PBXGroup;
 			children = (
+				F0000031 /* ChoiceChip.swift */,
+				F0000030 /* EmptyState.swift */,
+				F0000004 /* FormPrimitives.swift */,
+				F0000028 /* HearthNavigationChrome.swift */,
 				F0000003 /* HearthTokens.swift */,
-				G0000006 /* Components */,
+				F0000035 /* MemberAvatar.swift */,
+				F0000027 /* ScreenBackground.swift */,
+				F0000032 /* SeatPill.swift */,
+				F0000029 /* SectionLabel.swift */,
+				F0000036 /* SettingsRow.swift */,
+				F0000033 /* TableCard.swift */,
+				F0000034 /* TableHeading.swift */,
 			);
 			path = DesignSystem;
-			sourceTree = "<group>";
-		};
-		G0000006 /* Components */ = {
-			isa = PBXGroup;
-			children = (
-				F0000004 /* FormPrimitives.swift */,
-				F0000005 /* SharedComponents.swift */,
-			);
-			path = Components;
 			sourceTree = "<group>";
 		};
 		G0000007 /* Features */ = {
@@ -243,7 +262,16 @@
 				B0000002 /* RootView.swift in Sources */,
 				B0000003 /* HearthTokens.swift in Sources */,
 				B0000004 /* FormPrimitives.swift in Sources */,
-				B0000005 /* SharedComponents.swift in Sources */,
+				B0000027 /* ScreenBackground.swift in Sources */,
+				B0000028 /* HearthNavigationChrome.swift in Sources */,
+				B0000029 /* SectionLabel.swift in Sources */,
+				B0000030 /* EmptyState.swift in Sources */,
+				B0000031 /* ChoiceChip.swift in Sources */,
+				B0000032 /* SeatPill.swift in Sources */,
+				B0000033 /* TableCard.swift in Sources */,
+				B0000034 /* TableHeading.swift in Sources */,
+				B0000035 /* MemberAvatar.swift in Sources */,
+				B0000036 /* SettingsRow.swift in Sources */,
 				B0000006 /* SplashView.swift in Sources */,
 				B0000007 /* TablesHomeView.swift in Sources */,
 				B0000008 /* TableDetailView.swift in Sources */,
