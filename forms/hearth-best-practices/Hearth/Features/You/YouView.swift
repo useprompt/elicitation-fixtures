@@ -2,6 +2,7 @@ import SwiftUI
 
 struct YouView: View {
     @EnvironmentObject private var store: ClubStore
+    @State private var showContact = false
 
     var body: some View {
         ScreenBackground {
@@ -31,7 +32,9 @@ struct YouView: View {
                             SettingsRow(titleKey: "hearth.you.edit", systemImage: "person")
                         }
                         .buttonStyle(.plain)
-                        Button {} label: {
+                        Button {
+                            showContact = true
+                        } label: {
                             SettingsRow(titleKey: "hearth.you.desk", systemImage: "envelope")
                         }
                         .buttonStyle(.plain)
@@ -52,5 +55,13 @@ struct YouView: View {
         .navigationTitle("hearth.you.title")
         .navigationBarTitleDisplayMode(.large)
         .hearthNavigationChrome()
+        .navigationDestination(isPresented: $showContact) {
+            ContactFormView()
+        }
+        .onAppear {
+            if ProcessInfo.processInfo.arguments.contains("-open-contact") {
+                showContact = true
+            }
+        }
     }
 }

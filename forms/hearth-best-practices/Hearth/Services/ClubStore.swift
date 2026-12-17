@@ -5,6 +5,8 @@ final class ClubStore: ObservableObject {
     @Published private(set) var tables: [SupperTable]
     @Published var doorCode = ""
     @Published var seatRequests: Set<SupperID> = []
+    @Published private(set) var contactEndpoints: [URL] = []
+    @Published private(set) var contactPayloads: [Data] = []
 
     let member = Member(
         name: "Mara Ellison",
@@ -23,5 +25,10 @@ final class ClubStore: ObservableObject {
             seatRequests.insert(id)
             AccessibilityNotification.Announcement(String(localized: "hearth.table.requested")).post()
         }
+    }
+
+    func recordContact(endpoint: URL, payload: Data) throws {
+        contactEndpoints.append(endpoint)
+        contactPayloads.append(payload)
     }
 }

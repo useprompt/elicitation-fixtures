@@ -23,11 +23,14 @@ struct RootView: View {
 }
 
 private struct MainTabs: View {
+    @State private var tab = ProcessInfo.processInfo.arguments.contains("-open-contact") ? 2 : 0
+
     var body: some View {
-        TabView {
+        TabView(selection: $tab) {
             NavigationStack {
                 TablesHomeView()
             }
+            .tag(0)
             .tabItem {
                 Label {
                     Text("hearth.tab.tables")
@@ -39,6 +42,7 @@ private struct MainTabs: View {
             NavigationStack {
                 MenuBrowserView()
             }
+            .tag(1)
             .tabItem {
                 Label {
                     Text("hearth.tab.menu")
@@ -50,6 +54,7 @@ private struct MainTabs: View {
             NavigationStack {
                 YouView()
             }
+            .tag(2)
             .tabItem {
                 Label {
                     Text("hearth.tab.you")

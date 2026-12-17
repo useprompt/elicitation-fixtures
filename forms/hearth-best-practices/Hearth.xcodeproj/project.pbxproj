@@ -31,6 +31,21 @@
 		B0000023 /* ClubStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000023 /* ClubStore.swift */; };
 		B0000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0000024 /* Assets.xcassets */; };
 		B0000025 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0000025 /* Localizable.xcstrings */; };
+		B0000040 /* ValidationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000040 /* ValidationError.swift */; };
+		B0000041 /* FormFieldID.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000041 /* FormFieldID.swift */; };
+		B0000042 /* FormValues.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000042 /* FormValues.swift */; };
+		B0000043 /* Topic.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000043 /* Topic.swift */; };
+		B0000044 /* Name.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000044 /* Name.swift */; };
+		B0000045 /* Email.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000045 /* Email.swift */; };
+		B0000046 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000046 /* Message.swift */; };
+		B0000047 /* FormSubmitLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000047 /* FormSubmitLifecycle.swift */; };
+		B0000048 /* FormOptionsPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000048 /* FormOptionsPort.swift */; };
+		B0000049 /* ContactFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000049 /* ContactFormView.swift */; };
+		B0000050 /* HearthNetworkConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000050 /* HearthNetworkConfig.swift */; };
+		B0000051 /* HearthJSONCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000051 /* HearthJSONCodec.swift */; };
+		B0000052 /* HearthFormOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000052 /* HearthFormOptions.swift */; };
+		B0000053 /* HearthContactSubmit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000053 /* HearthContactSubmit.swift */; };
+		B0000054 /* FormEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000054 /* FormEnvironment.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -60,6 +75,21 @@
 		F0000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F0000025 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		F0000026 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F0000040 /* ValidationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationError.swift; sourceTree = "<group>"; };
+		F0000041 /* FormFieldID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormFieldID.swift; sourceTree = "<group>"; };
+		F0000042 /* FormValues.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormValues.swift; sourceTree = "<group>"; };
+		F0000043 /* Topic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Topic.swift; sourceTree = "<group>"; };
+		F0000044 /* Name.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Name.swift; sourceTree = "<group>"; };
+		F0000045 /* Email.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Email.swift; sourceTree = "<group>"; };
+		F0000046 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		F0000047 /* FormSubmitLifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormSubmitLifecycle.swift; sourceTree = "<group>"; };
+		F0000048 /* FormOptionsPort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormOptionsPort.swift; sourceTree = "<group>"; };
+		F0000049 /* ContactFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactFormView.swift; sourceTree = "<group>"; };
+		F0000050 /* HearthNetworkConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthNetworkConfig.swift; sourceTree = "<group>"; };
+		F0000051 /* HearthJSONCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthJSONCodec.swift; sourceTree = "<group>"; };
+		F0000052 /* HearthFormOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthFormOptions.swift; sourceTree = "<group>"; };
+		F0000053 /* HearthContactSubmit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthContactSubmit.swift; sourceTree = "<group>"; };
+		F0000054 /* FormEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormEnvironment.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -138,6 +168,7 @@
 				G0000010 /* Menu */,
 				G0000008 /* Splash */,
 				G0000009 /* Tables */,
+				G0000014 /* Contact */,
 				G0000011 /* You */,
 			);
 			path = Features;
@@ -189,8 +220,30 @@
 			isa = PBXGroup;
 			children = (
 				F0000023 /* ClubStore.swift */,
+				F0000050 /* HearthNetworkConfig.swift */,
+				F0000051 /* HearthJSONCodec.swift */,
+				F0000052 /* HearthFormOptions.swift */,
+				F0000053 /* HearthContactSubmit.swift */,
+				F0000054 /* FormEnvironment.swift */,
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		G0000014 /* Contact */ = {
+			isa = PBXGroup;
+			children = (
+				F0000040 /* ValidationError.swift */,
+				F0000041 /* FormFieldID.swift */,
+				F0000042 /* FormValues.swift */,
+				F0000043 /* Topic.swift */,
+				F0000044 /* Name.swift */,
+				F0000045 /* Email.swift */,
+				F0000046 /* Message.swift */,
+				F0000047 /* FormSubmitLifecycle.swift */,
+				F0000048 /* FormOptionsPort.swift */,
+				F0000049 /* ContactFormView.swift */,
+			);
+			path = Contact;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -280,6 +333,21 @@
 				B0000017 /* SupperTable.swift in Sources */,
 				B0000019 /* Member.swift in Sources */,
 				B0000023 /* ClubStore.swift in Sources */,
+				B0000040 /* ValidationError.swift in Sources */,
+				B0000041 /* FormFieldID.swift in Sources */,
+				B0000042 /* FormValues.swift in Sources */,
+				B0000043 /* Topic.swift in Sources */,
+				B0000044 /* Name.swift in Sources */,
+				B0000045 /* Email.swift in Sources */,
+				B0000046 /* Message.swift in Sources */,
+				B0000047 /* FormSubmitLifecycle.swift in Sources */,
+				B0000048 /* FormOptionsPort.swift in Sources */,
+				B0000049 /* ContactFormView.swift in Sources */,
+				B0000050 /* HearthNetworkConfig.swift in Sources */,
+				B0000051 /* HearthJSONCodec.swift in Sources */,
+				B0000052 /* HearthFormOptions.swift in Sources */,
+				B0000053 /* HearthContactSubmit.swift in Sources */,
+				B0000054 /* FormEnvironment.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
